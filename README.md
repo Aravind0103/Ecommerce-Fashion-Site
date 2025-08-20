@@ -183,8 +183,7 @@ e-commerce-fashion-app/
 
 Interested in learning more or collaborating?
 
-* 🔗 [LinkedIn – GopiKrish01](https://www.linkedin.com/in/gopikrish01)
-* 📧 [gopi22029.it@rmkec.ac.in](mailto:gopi22029.it@rmkec.ac.in)
+* 📧 [arav22010.it@rmkec.ac.in](mailto:arav22010.it@rmkec.ac.in)
 
 ---
 
